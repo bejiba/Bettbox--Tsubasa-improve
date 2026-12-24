@@ -1,6 +1,6 @@
 # Bettbox × tsubasa-tun 使用与部署指南
 
-## 客户端安装（Bettbox）
+## 客户端安装（Bettbox 内核仅限于win端）
 
 将下载的 `.zip` 压缩包解压后，把全部文件复制到 **Bettbox** 安装目录下覆盖替换即可。
 
